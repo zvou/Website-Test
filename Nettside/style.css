@@ -1,0 +1,85 @@
+* {
+   box-sizing: border-box;
+    
+}
+
+body, html {
+    height: 100%;
+}
+
+body, h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+}
+
+body {
+    background-image: url(bg5.jpeg);
+    background-attachment: fixed;
+    min-height: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-size: 100%;
+  
+}
+
+
+.menu {
+    color: aliceblue;
+
+}
+
+.header {
+    color: aliceblue;
+    text-align: center;
+    vertical-align: middle;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%)
+}
+
+h1 {
+    font-size: calc(0.5em + 3.5vmax);
+    text-transform: uppercase;
+    margin-bottom: 0.1em;
+    
+}
+
+h1:hover {
+    color: rgba(96, 46, 11, 0.56);
+    transition: 3.5s ease-in-out;
+}
+
+.links {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    text-transform: capitalize;
+    font-size: calc(0.5em + 0.9vmax);
+    text-align: center;
+    line-height: 25px;
+    
+}
+
+a {
+    color: aliceblue;
+}
+
+a:link {
+    text-decoration: none;
+}
+
+a:active {
+    color: rgba(96, 46, 11, 0.56);
+}
+
+a:visited {
+    color: aliceblue;
+}
+
+a:hover {
+    color: rgba(96, 46, 11, 0.56);
+    transition: 3.5s ease;
+    cursor: pointer;
+}

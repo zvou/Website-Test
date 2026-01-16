@@ -1,0 +1,153 @@
+* {
+   box-sizing: border-box;
+    
+}
+
+body, html {
+    height: 100%;
+}
+
+body, h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+}
+
+body {
+    background-image: url(bg6.jpeg);
+    background-attachment: fixed;
+    min-height: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-size: 100%;
+  
+}
+
+.header {
+    color: white;
+    text-align: center;
+    vertical-align: middle;
+}
+
+h1 {
+    font-size: calc(0.5em + 6vmax);
+    font-family: 'Roboto', sans-serif;
+    text-transform: capitalize;
+    margin-bottom: 1em;
+    margin-top: 1em;
+    
+}
+
+.col1 {
+    font-family: 'Roboto', sans-serif;
+    text-align: justify;
+    color: black;
+    background-color: white;
+    min-height: 300px;
+    width: 50%;
+    padding: 50px;
+    padding-top: 20px;
+    min-width: 200px;
+    margin-right: auto;
+    margin-left: auto;
+    
+}
+
+.letters {
+    font-size: 3em;
+    font-family: 'Roboto', sans-serif;
+}
+
+h1:hover {
+    color: rgba(185, 137, 97, 0.6);
+    transition: 3.5s ease-in-out;
+}
+
+ul {
+    list-style-type: none;
+    
+}
+
+li.one {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto thin', sans-serif;
+}
+
+li.two {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto thin', sans-serif;
+    font-style: italic;
+}
+
+li.three {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto light', sans-serif;
+}
+
+li.four {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto light', sans-serif;
+    font-style: italic;
+}
+li.five {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto regular', sans-serif;
+}
+
+li.six {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto regular', sans-serif;
+    font-style: italic;
+}
+
+li.seven {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto medium', sans-serif;
+}
+
+li.eight {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto medium', sans-serif;
+    font-style: italic;
+}
+
+li.nine {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto bold', sans-serif;
+}
+
+li.ten {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto bold', sans-serif;
+    font-style: italic;
+}
+
+li.eleven {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto black', sans-serif;
+}
+
+li.twelve {
+    font-size: calc(0.5em + 1.3vw);
+    font-family: 'Roboto black', sans-serif;
+    font-style: italic;
+}
+
+
+img {
+  max-width:600px;
+  max-height:600px;
+  width: 100%;
+  height: auto;
+}
+
+.home {
+    color: white;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+}
+
+.home:hover {
+    color: rgba(0, 0, 0, 0.6);
+    transition: 3.5s ease-in-out;
+}
